@@ -178,11 +178,9 @@ export default function AlertTemplateGenerator() {
     setVtError("");
     setVtResult(null);
     try {
-      const response = await fetch(`http://localhost:5000/api/vt/${ip}`, {
-        headers: {
-          "x-apikey": process.env.REACT_APP_VT_API_KEY || "",
-        },
-      });
+      const response = await fetch(
+        `https://alert-template-production.up.railway.app/api/vt/${ip}`,
+      );
       if (!response.ok) throw new Error("VirusTotal API error");
       const data = await response.json();
       const stats = data?.data?.attributes?.last_analysis_stats;
