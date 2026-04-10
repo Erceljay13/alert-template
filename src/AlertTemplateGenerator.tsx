@@ -377,7 +377,7 @@ export default function AlertTemplateGenerator() {
 
           {vtLoading && (
             <p style={{ color: "#4a7a9b", fontSize: 12, letterSpacing: 1 }}>
-              // Scanning IP on VirusTotal...
+              Scanning IP on VirusTotal...
             </p>
           )}
 
